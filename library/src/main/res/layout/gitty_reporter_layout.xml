@@ -32,7 +32,7 @@
                 android:textColor="@color/gittyreporter_text"
                 android:textSize="@dimen/abc_text_size_display_1_material"
                 android:paddingStart="16dp" />
-            <androidx.cardview.widget.CardView
+            <com.google.android.material.card.MaterialCardView
                 android:id="@+id/gittyreporter_card_view"
                 android:layout_width="fill_parent"
                 android:layout_height="fill_parent">
@@ -88,7 +88,7 @@
                             android:inputType="textAutoCorrect|textCapSentences" />
                     </com.google.android.material.textfield.TextInputLayout>
                 </LinearLayout>
-            </androidx.cardview.widget.CardView>
+            </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
     </ScrollView>
     </FrameLayout>
@@ -122,7 +122,7 @@
                     android:textColor="@color/gittyreporter_text"
                     android:textSize="@dimen/abc_text_size_display_1_material"
                     android:paddingStart="16dp" />
-                <androidx.cardview.widget.CardView
+                <com.google.android.material.card.MaterialCardView
                     android:layout_width="fill_parent"
                     android:layout_height="fill_parent">
                     <LinearLayout
@@ -176,7 +176,7 @@
                             android:onClick="openGitHubRegisterPage"
                             android:text="@string/gittyreporter_login_skip"/>
                     </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
         </ScrollView>
     </FrameLayout>
